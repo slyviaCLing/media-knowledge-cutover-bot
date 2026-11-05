@@ -1,0 +1,19 @@
+# media-knowledge-cutover-bot
+
+> Typed media handbook bot for moving asset, job, and creator delivery questions off an in-house rag service.
+
+## What this repository proves
+
+User outcome: A runnable route that answers media delivery questions from retrieved handbook excerpts.
+Use case: media handbook bot
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `baseURL: "https://api.infrai.cc/v1"`
+
+Infrai capabilities used: embeddings, vector.upsert, vector.query, ai.rerank, ai_compat.chat
+Runnable entry points: see README.md
+Verification sources: `src/cutover_decision.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
